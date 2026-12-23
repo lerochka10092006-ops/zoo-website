@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Северный зоопарк — Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    Северный зоопарк
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+                        <li class="nav-item"><a class="nav-link" href="materials.html">Полезные материалы</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="image/белый_медведь.webp" class="d-block w-100 slider-img" alt="Белый медведь">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Добро пожаловать в Северный зоопарк!</h2>
+                        <p>Откройте удивительный мир северной природы.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/Амурский_тигр.jpg" class="d-block w-100 slider-img" alt="Амурский тигр">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Редкие виды под нашей защитой</h2>
+                        <p>Узнайте больше о животных Красной книги.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/Сова.jpeg" class="d-block w-100 slider-img" alt="Сова">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Образовательные программы</h2>
+                        <p>Экскурсии, лекции и мастер-классы для детей и взрослых.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+        <!-- Новости -->
+        <section class="container my-5">
+            <h2 class="section-title">Новости зоопарка</h2>
+            <div class="row g-4">
+                <article class="col-md-4">
+                    <div class="card news-card h-100">
+                        <img src="image/белый_медведь.webp" class="card-img-top" alt="Белый медведь">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Событие</span>
+                            <h5 class="card-title">Открытие нового вольера для белых медведей</h5>
+                            <p class="card-text">С 1 июня наш зоопарк расширяет территорию: построен просторный вольер с бассейном.</p>
+                            <a href="#" class="btn btn-outline-success btn-sm">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="card news-card h-100">
+                        <img src="image/Амурский_тигр.jpg" class="card-img-top" alt="Амурский тигр">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Акция</span>
+                            <h5 class="card-title">Дни бесплатного посещения для школьников</h5>
+                            <p class="card-text">Каждую первую среду месяца вход для школьников бесплатный по предварительной записи.</p>
+                            <a href="#" class="btn btn-outline-success btn-sm">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="card news-card h-100">
+                        <img src="image/Сова.jpeg" class="card-img-top" alt="Сова">
+                        <div class="card-body">
+                            <span class="badge bg-info text-dark mb-2">Образование</span>
+                            <h5 class="card-title">Новый курс «Юный биолог»</h5>
+                            <p class="card-text">Занятия для детей 8–12 лет: наблюдение за животными, основы ухода и экологии.</p>
+                            <a href="materials.html" class="btn btn-outline-success btn-sm">К материалам</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="bg-light py-5">
+            <div class="container text-center">
+                <h2 class="section-title">Почему стоит нас посетить?</h2>
+                <div class="row g-4 mt-3">
+                    <div class="col-md-4">
+                        <div class="feature-box p-4">
+                            <h3>50+ видов</h3>
+                            <p>Животные Севера, редкие птицы и хищники.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-box p-4">
+                            <h3>Экскурсии</h3>
+                            <p>Ежедневные групповые и индивидуальные туры.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-box p-4">
+                            <h3>Экологика</h3>
+                            <p>Программы сохранения редких видов и просвещения.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="about.html" class="btn btn-success mt-4">Узнать больше о нас</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer bg-dark text-white py-4 mt-5">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <p class="mb-0">&copy; 2026 Северный зоопарк. Все права защищены.</p>
+            <p class="mb-0">Екатеринбург, ул. Зоологическая, 1</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
